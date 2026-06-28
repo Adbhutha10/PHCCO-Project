@@ -1,0 +1,30 @@
+# System Files
+.DS_Store
+
+# Python Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Recovery Files
+rec_*.py
+recover*.py
+recovery.json
+recovery.txt
+
+# Temporary / Test Scripts
+temp_check*.py
+test.py
+test_script.py
+fix_quotes.py
+check_time.py
+
+# Ignore normal resolution PNGs when a high-res version exists
+dose_response_623_fixed.png
+drug_response_6panel_623.png
+drug_washout_623_egfr_24h.png
+dynamic_o2_623_labeled.png
+erk_transient_623.png
+hypoxia_623_final_clean.png
+sensitivity_analysis_623_fixed.png
