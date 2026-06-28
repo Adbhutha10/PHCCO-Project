@@ -1,5 +1,7 @@
 # 🧬 Modeling Hypoxia and EGFR Amplification in TKI Resistance (BioModels 623 Extended)
 
+*This project was developed as part of the PHCCO summer internship program at the Indian Institute of Science (IISc), Bangalore.*
+
 ## 📌 Biological Overview
 Targeted therapies, such as the Tyrosine Kinase Inhibitor (TKI) **Gefitinib**, have revolutionized the treatment of EGFR-mutated cancers. However, clinical efficacy is often limited by acquired or intrinsic drug resistance. 
 
